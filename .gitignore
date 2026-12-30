@@ -1,0 +1,23 @@
+# Data and runtime files: never commit
+/data
+/sample_data/
+*.db
+*.db-journal
+*.sqlite
+*.bb
+*.gz
+job_results/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+
+# Frontend
+node_modules/
+dist/
+
+*.log
+.DS_Store
