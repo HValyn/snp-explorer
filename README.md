@@ -8,6 +8,8 @@ about the results through a **local** LLM (Ollama). No variant list leaves your 
 
 ![Overview page with made-up demo data](docs/overview.jpg)
 
+Just want to look up a few variants? Use [SNP Search](https://hvalyn.github.io/snp-search/) in your browser, with nothing to install.
+
 ## What it does
 
 - **Look up rsIDs** and see frequency, clinical significance, predicted effect and gene in one table.
